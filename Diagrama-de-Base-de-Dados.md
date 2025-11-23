@@ -1,0 +1,1 @@
+Aqui vai ficar o diagrama da base de dados e explicações sobre decisões tomadas.
