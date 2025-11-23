@@ -5,6 +5,15 @@ Bem-vindo à wiki do projeto **Sistema de Gestão de Resíduos**, uma plataforma
 Esta wiki documenta o planejamento, decisões técnicas e guias necessários para entender e contribuir com o desenvolvimento do sistema.
 
 ---
+##  Estrutura Geral da Wiki
+
+A wiki seguirá a seguinte organização:
+
+- **Home** - visão geral + navegação principal  
+- **Sprints** - planejamento detalhado do desenvolvimento  
+- **Fluxo de Versionamento** - orientações sobre versionamento 
+
+---
 
 ## Sobre o Projeto
 ### O Problema
@@ -32,13 +41,11 @@ Usuários que disponibilizam pontos de coleta e doação, alimentando o mapa col
 - Dores: Baixa visibilidade do seu ponto de coleta; recebimento de materiais misturados/errados.
 - Objetivo: Divulgar seu local e especificar quais materiais aceita receber.
 
-
 ## MVP
 1. Autenticação: Login e Cadastro para Geradores e Coletores.
 2. Gestão de pontos de coletas (Coletor): Cadastro de locais fisicos com endereço e seleção de materiais aceitos.
 3. Busca Inteligente (Gerador): Mapa ou Lista filtravél por tipo de material a ser descartado.
 4. Área Educativa: Informações sobre como preparar o residuo para o descarte correto.
-
 
 ## Requisitos funcionais (RF)
 * [RF-00] - Autenticação e Perfil
@@ -62,14 +69,30 @@ Usuários que disponibilizam pontos de coleta e doação, alimentando o mapa col
 - [RNF-003] - Responsividade (Design/Frontend): O sistema deve ser responsivo, adaptando o layout corretamente para telas de computadores (Desktop) e dispositivos móveis (Smartphones), já que o usuário pode estar na rua procurando um ponto de coleta.
 - [RNF-004] - Usabilidade: A interface deve ser intuitiva e limpa, permitindo que um usuário encontre um ponto de coleta em no máximo 3 cliques a partir da tela inicial.
 
-
-
 ---
 
-##  Estrutura Geral da Wiki
+## Jornada do Usuario
+Para entender o fluxo da aplicação, mapeamos as etapas principais de cada perfil:
 
-A wiki seguirá a seguinte organização:
+* Jornada do Gerador (Gerador -> Cidadão)
+    - Acesso: O usuário acessa a plataforma e, opcionalmente, faz login.
+    -  Necessidade: Ele deseja descartar um resíduo específico (ex: Óleo de cozinha).
+    - Busca: Ele utiliza a busca ou filtro para encontrar locais próximos que aceitem esse material.
+    - Resultado: O sistema exibe os pontos no mapa ou em lista, com endereço e horários.
+    - Ação: O usuário se dirige ao local informado.
 
-- **Home** - visão geral + navegação principal  
-- **Sprints** - planejamento detalhado do desenvolvimento  
-- **Fluxo de Versionamento** - orientações sobre versionamento 
+* Jornada do Coletor (Coletor -> Empresa/ONG)
+    - Cadastro: O coletor cria uma conta jurídica/institucional.
+    - Configuração: Ele acessa o painel para cadastrar seus Pontos de Coleta.
+    - Detalhes: No formulário, ele define o endereço exato e marca os tipos de materiais que aceita (Vidro, Papel, Metal, etc.).
+    - Visibilidade: O ponto passa a aparecer imediatamente nas buscas dos Geradores.
+    - Gestão: O coletor pode editar ou remover o ponto caso deixe de aceitar determinado material.
+
+---
+## Transparencia 
+* Utilizamos os seguintes materiais como referencia e auxilio durante o desenvolvimento dessa aplicação:
+   - [Recicla +Brasil ](https://github.com/fabianojunior139/Recicla-Brasil)
+   - [Recicla365 ](https://www.ecycle.com.br/categoria/agua-e-saneamento/compostagem/)
+       - [ecycle](https://www.ecycle.com.br/categoria/agua-e-saneamento/compostagem/) -
+- i
+
