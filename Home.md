@@ -6,14 +6,6 @@ Esta wiki documenta o planejamento, decisões técnicas e guias necessários par
 
 ---
 
-## Índice
-Use a navegação abaixo para acessar as páginas disponíveis:
-
-- [Sprints](./SPRINTS.md) - Detalhamento completo das 4 sprints do projeto  
-- [Fluxo de Git](./Fluxo de Git.md) - Orientações gerais sobre versionamento de código
-
----
-
 ## Sobre o Projeto
 
 O sistema tem como objetivo:
