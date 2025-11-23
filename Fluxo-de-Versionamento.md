@@ -19,7 +19,7 @@ Configura todo pull com rebase por default, evita muito conflito e te força a t
 git config --global pull.rebase true
 `````
 
-### Passo a passo de como iniciar nova Funcionalidade
+### Iniciar nova Funcionalidade
 
 ```bash
 
