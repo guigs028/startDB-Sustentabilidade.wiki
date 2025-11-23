@@ -7,8 +7,12 @@ Esta wiki documenta o planejamento, decisões técnicas e guias necessários par
 ---
 
 ## Sobre o Projeto
+### O Problema
 
-O sistema tem como objetivo:
+Famílias e pequenas empresas geram diariamente resíduos que poderiam ser reciclados ou reutilizados, mas acabam no lixo comum devido à falta de informação sobre como separar corretamente e à dificuldade logística de encontrar locais que aceitem materiais específicos (como eletrônicos, óleo, vidro ou roupas).
+
+
+### O objetivo
 
 - Registrar resíduos gerados para encontrar o melhor destino  
 - Ajudar usuários a entender a separação correta do lixo  
@@ -16,13 +20,49 @@ O sistema tem como objetivo:
 - Permitir que coletores se cadastrem informando endereços e horários  
 - Mostrar indicadores ambientais para incentivar hábitos sustentáveis  
 
-Existem **dois papéis** principais no sistema:
+## Existem **dois papéis** principais no sistema:
 
 ### 👤 Gerador
-Usuários comuns que desejam registrar resíduos e encontrar locais de descarte.
+Usuários comuns que desejam descartar itens corretamente.
+- Dores: Não sabe onde fica o ecoponto; não sabe se a caixa de pizza é reciclável.
+- Objetivo: Encontrar o ponto de descarte mais próximo de forma rápida.
 
 ### ♻️ Coletor
 Usuários que disponibilizam pontos de coleta e doação, alimentando o mapa colaborativamente (crowdsourcing).
+- Dores: Baixa visibilidade do seu ponto de coleta; recebimento de materiais misturados/errados.
+- Objetivo: Divulgar seu local e especificar quais materiais aceita receber.
+
+
+## MVP
+1. Autenticação: Login e Cadastro para Geradores e Coletores.
+2. Gestão de pontos de coletas (Coletor): Cadastro de locais fisicos com endereço e seleção de materiais aceitos.
+3. Busca Inteligente (Gerador): Mapa ou Lista filtravél por tipo de material a ser descartado.
+4. Área Educativa: Informações sobre como preparar o residuo para o descarte correto.
+
+
+## Requisitos funcionais (RF)
+* [RF-00] - Autenticação e Perfil
+  - RF-001: O sistema deve permitir o cadastro de novos usuários, selecionando o tipo de perfil (Gerador ou Coletor).
+  - RF-002: O sistema deve permitir o login de usuários cadastrados.
+  - RF-003: O usuário deve conseguir editar seus dados básicos de perfil. 
+* [RF-01] - Módulo do Gerador
+  - RF-010: O Gerador deve poder visualizar uma lista de materiais recicláveis suportados pelo sistema.
+  - RF-011: O Gerador deve poder buscar pontos de coleta filtrando por tipo de material (ex: "Onde descarto pilhas?").
+  - RF-012: O sistema deve exibir o resultado da busca em formato de lista com endereço detalhado OU marcadores no mapa.
+  - RF-013: O Gerador deve ter acesso a uma seção informativa com dicas de reciclagem.
+* [RF-02] - Módulo do Coletor
+  - RF-020: O Coletor deve poder cadastrar um ou mais Pontos de Coleta associados à sua conta.
+  - RF-021: No cadastro do ponto, o Coletor deve informar: Nome do Local, Endereço/Coordenadas e Lista de Materiais Aceitos.
+  - RF-022: O Coletor deve poder editar ou excluir seus pontos de coleta.
+  - RF-023: O Coletor deve visualizar uma lista com todos os seus pontos cadastrados (Dashboard).
+
+## Requisitos não funcionais (RNF)
+- [RNF-001] - Disponibilidade: O sistema deve estar disponivel via navegadores como chrome e firefox.
+- [RNF-002] - Segurança: As senhas dos usuários devem ser armazenadas de forma criptografada no banco de dados.
+- [RNF-003] - Responsividade (Design/Frontend): O sistema deve ser responsivo, adaptando o layout corretamente para telas de computadores (Desktop) e dispositivos móveis (Smartphones), já que o usuário pode estar na rua procurando um ponto de coleta.
+- [RNF-004] - Usabilidade: A interface deve ser intuitiva e limpa, permitindo que um usuário encontre um ponto de coleta em no máximo 3 cliques a partir da tela inicial.
+
+
 
 ---
 
@@ -32,4 +72,4 @@ A wiki seguirá a seguinte organização:
 
 - **Home** - visão geral + navegação principal  
 - **Sprints** - planejamento detalhado do desenvolvimento  
-- **Fluxo de Git** - orientações sobre versionamento 
+- **Fluxo de Versionamento** - orientações sobre versionamento 
