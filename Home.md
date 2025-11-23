@@ -20,7 +20,7 @@ Famílias e pequenas empresas geram diariamente resíduos que poderiam ser recic
 - Permitir que coletores se cadastrem informando endereços e horários  
 - Mostrar indicadores ambientais para incentivar hábitos sustentáveis  
 
-## Existem **dois papéis** principais no sistema:
+## Atores no sistema:
 
 ### 👤 Gerador
 Usuários comuns que desejam descartar itens corretamente.
