@@ -6,6 +6,11 @@ O sistema será desenvolvido em **4 sprints**, cada uma com **5 dias**, incluind
 
 ---
 
+## Diagrama
+
+<img width="1718" height="555" alt="image" src="https://github.com/user-attachments/assets/2ff38433-07a5-4649-a1c5-45ba86c7edf5" />
+
+
 ## 🟦 Sprint 1 - Prototipação + Estrutura Base (5 dias)
 
 ### 🎯 Objetivo
