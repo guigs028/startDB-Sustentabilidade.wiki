@@ -1,4 +1,4 @@
-# 🏠 Home — Sistema de Gestão de Resíduos
+# Home - Sistema de Gestão de Resíduos
 
 Bem-vindo à wiki do projeto **Sistema de Gestão de Resíduos**, uma plataforma colaborativa que conecta **geradores de resíduos** a **coletores**, incentivando práticas ambientais responsáveis como reciclagem, doação, compostagem e descarte correto.
 
@@ -6,15 +6,15 @@ Esta wiki documenta o planejamento, decisões técnicas e guias necessários par
 
 ---
 
-## 📘 Índice
+## Índice
 Use a navegação abaixo para acessar as páginas disponíveis:
 
-- [Sprints](./SPRINTS.md) — Detalhamento completo das 4 sprints do projeto  
-- *(Novas páginas serão adicionadas conforme avanço do projeto)*
+- [Sprints](./SPRINTS.md) - Detalhamento completo das 4 sprints do projeto  
+- [Fluxo de Git](./Fluxo de Git.md) - Orientações gerais sobre versionamento de código
 
 ---
 
-## 🧭 Sobre o Projeto
+## Sobre o Projeto
 
 O sistema tem como objetivo:
 
@@ -34,12 +34,10 @@ Usuários que disponibilizam pontos de coleta e doação, alimentando o mapa col
 
 ---
 
-## 🏗 Estrutura Geral da Wiki
+##  Estrutura Geral da Wiki
 
 A wiki seguirá a seguinte organização:
 
-- **Home** → visão geral + navegação principal  
-- **Sprints** → planejamento detalhado do desenvolvimento  
-- **Documentação Técnica** (a criar)  
-- **Modelagem do Banco de Dados** (a criar)  
-- **Design / UI** (a criar)
+- **Home** - visão geral + navegação principal  
+- **Sprints** - planejamento detalhado do desenvolvimento  
+- **Fluxo de Git** - orientações sobre versionamento 
