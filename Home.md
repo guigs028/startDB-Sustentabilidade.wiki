@@ -66,8 +66,7 @@ Usuários que disponibilizam pontos de coleta e doação, alimentando o mapa col
 ## Requisitos não funcionais (RNF)
 - [RNF-001] - Disponibilidade: O sistema deve estar disponivel via navegadores como chrome e firefox.
 - [RNF-002] - Segurança: As senhas dos usuários devem ser armazenadas de forma criptografada no banco de dados.
-- [RNF-003] - Responsividade (Design/Frontend): O sistema deve ser responsivo, adaptando o layout corretamente para telas de computadores (Desktop) e dispositivos móveis (Smartphones), já que o usuário pode estar na rua procurando um ponto de coleta.
-- [RNF-004] - Usabilidade: A interface deve ser intuitiva e limpa, permitindo que um usuário encontre um ponto de coleta em no máximo 3 cliques a partir da tela inicial.
+- [RNF-003] - Usabilidade: A interface deve ser intuitiva e limpa, permitindo que um usuário encontre um ponto de coleta em no máximo 3 cliques a partir da tela inicial.
 
 ---
 
