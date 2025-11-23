@@ -5,62 +5,61 @@
 ### Branches Principais
 
 - **`main`**: Branch de produção. Contém código estável e testado.
-- **`develop`**: Branch de desenvolvimento. Integração de novas funcionalidades.
 
 ### Branches de Trabalho
 
-- **`feature/nome-da-funcionalidade`**: Para desenvolvimento de novas funcionalidades
+- **`feat/nome-da-funcionalidade`**: Para desenvolvimento de novas funcionalidades
 - **`fix/nome-do-bug`**: Para correção de bugs
-- **`hotfix/nome-da-correcao`**: Para correções urgentes em produção
 
 ## Fluxo de Trabalho
 
-### 1. Iniciar Nova Funcionalidade
+### Configurações iniciais
+Configura todo pull com rebase por default, evita muito conflito e te força a trabalhar com versionamento por stash.
+````bash
+git config --global pull.rebase true
+`````
+
+### Passo a passo de como iniciar nova Funcionalidade
 
 ```bash
-# Atualizar develop
-git checkout develop
-git pull origin develop
 
 # Criar branch de feature
-git checkout -b feature/nome-da-funcionalidade
+git checkout -b feat/nome-da-funcionalidade
+git push -u origin feat/nome-da-funcionalidade # mande sua branch pro repositorio remoto
+git merge main # se a branch não for da main de um merge da main na sua branch (use o stash se necessario)
 
-# Trabalhar normalmente
+# Trabalhe normalmente em sua branch
 git add .
 git commit -m "feat: descrição da funcionalidade"
 
-# Enviar para o remoto
-git push -u origin feature/nome-da-funcionalidade
+# Finalize
+git push
+# Fluxo no GitHub:
+# 1. Abra o Pull Request (PR)
+# 2. Vincule o PR à issue correspondente
+# 3. Aguarde o Code Review e a aprovação da CI
+# 4. Após o merge/rebase, delete a branch local
+
 ```
 
-### 2. Manter Branch Atualizada
+### Manter Branch Atualizada
 
 ```bash
-# Buscar atualizações do develop
-git checkout feature/sua-feature
-git pull origin develop
+# Buscar atualizações da main com o repositorio remoto
+git checkout main
+git pull 
+git fetch # Puxa todas as branchs remotas (se necessario)
+
+# Para evitar conflitos caso tenha "uncommitted changes"
+git stash push -m "WIP: trabalando...."  # O stash serve para guardar as suas alterações e evitar conflitos 
+git stash list # retorna lista de tudo que foi stasheado
+git stash pop # reaplique tudo que for guardado no stash
+git stash drop stash@{0}   # remova o stash dps 
 
 # Resolver conflitos se necessário
 git add .
 git commit -m "fix: resolve conflitos"
-```
 
-### 3. Finalizar Feature
-
-```bash
-# Atualizar com develop
-git checkout feature/sua-feature
-git pull origin develop
-
-# Enviar alterações
-git push origin feature/sua-feature
-
-# Criar Pull Request no GitHub
-# Aguardar revisão e aprovação
-# Após merge, deletar branch local
-git checkout develop
-git pull origin develop
-git branch -d feature/sua-feature
 ```
 
 ## Convenção de Commits
