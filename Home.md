@@ -88,6 +88,20 @@ Para entender o fluxo da aplicação, mapeamos as etapas principais de cada perf
     - Gestão: O coletor pode editar ou remover o ponto caso deixe de aceitar determinado material.
 
 ---
+
+## Rotas da nossa aplicação (esboço)
+- login 
+- cadastro 
+- pagina informativa
+- cadastrar item (gerador)
+- meu perfil (gerador / coletor)
+- mapa/lista (gerador)
+- home items cadastrados (gerador)
+- home pontos cadastrados (coletor)
+- cadastrar ponto (coletor)
+- editar ponto (coletor)
+- editar item (gerador) 
+
 ## Transparencia 
 * Utilizamos os seguintes materiais como referencia e auxilio durante o desenvolvimento dessa aplicação:
    - [Recicla +Brasil ](https://github.com/fabianojunior139/Recicla-Brasil)
