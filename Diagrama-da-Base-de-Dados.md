@@ -2,4 +2,4 @@ Aqui vai ficar o diagrama da base de dados e explicações sobre decisões tomad
 
 Link: https://dbdiagram.io/d/diagrama-base-de-dados-69114a1b6735e11170f97a78
 
-<img width="1178" height="655" alt="image" src="https://github.com/user-attachments/assets/a5b0b84f-47f1-4e63-9eb6-91241954cb57" />
+<img width="1067" height="671" alt="image" src="https://github.com/user-attachments/assets/9989f62c-01ca-43a9-9a10-a7c9118c71aa" />
