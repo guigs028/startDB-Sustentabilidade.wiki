@@ -8,7 +8,7 @@
 <img width="719" height="735" alt="image" src="https://github.com/user-attachments/assets/63bc3be3-581c-4ca7-809a-fdb3fc5c9788" />
 
 
-## Telas da nossa aplicação 
+## Telas do Figma da nossa aplicação 
 Não oficial (talvez mude)
 <img width="1193" height="841" alt="image" src="https://github.com/user-attachments/assets/9371787c-e626-422a-9877-53a558e5d94b" />
 
