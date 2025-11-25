@@ -4,13 +4,15 @@
 
 
 ## Wireframe
+Esboço simples da aplicação envolvendo os fluxos do sistema.
 
 <img width="719" height="735" alt="image" src="https://github.com/user-attachments/assets/63bc3be3-581c-4ca7-809a-fdb3fc5c9788" />
 
 
 ## Telas do Figma da nossa aplicação 
-Não oficial (talvez mude)
-<img width="1193" height="841" alt="image" src="https://github.com/user-attachments/assets/9371787c-e626-422a-9877-53a558e5d94b" />
+Essas telas servirão como base para o desenvolvimento da nossa aplicação (talvez mude durante o desenvolvimento)
+
+<img width="915" height="601" alt="image" src="https://github.com/user-attachments/assets/822e7cee-92b9-45ac-98f1-76c1dddf1310" />
 
 
 ## 🗺️ Sitemap & Fluxo de Navegação
