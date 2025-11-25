@@ -9,16 +9,16 @@ O projeto adota a estratégia de **Monorepo**, unificando o código do cliente (
 ### Diagrama da Solução
 <img width="868" height="489" alt="image" src="https://github.com/user-attachments/assets/55f767bc-0fa3-4e43-aec8-5efaebc2e0ad" />
 
+Componentes no Sistema:
+* Frontend: Envia requisições para o servidor.
+* Backend: Processa todas as regras de negócio do sistema
+* Banco de dados: Armazena os dados 
+
 ### Diagrama ER (Banco de Dados)
 <img width="1034" height="625" alt="image" src="https://github.com/user-attachments/assets/8854d7cc-1100-483e-8899-1afe43283dc1" />
 
 ### Diagrama de Classes
 Esboço das classes que contém no Backend.
 
-
-## Componentes no Sistema
-1. Frontend: Envia requisições para o servidor.
-2. Backend: Processa todas as regras de negócio do sistema
-3. Banco de dados: Armazena os dados 
 
 
