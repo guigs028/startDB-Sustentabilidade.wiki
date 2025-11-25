@@ -1,6 +1,6 @@
 
 ## Recursos Visuais
-* Link pro Figma: 
+* Link pro Figma: https://www.figma.com/design/papolSWLpcvXhH1Q3PiE82/startDB-Sustentabilidade?m=auto&t=Le449GC4puv5leS0-1
 
 
 ## Wireframe
