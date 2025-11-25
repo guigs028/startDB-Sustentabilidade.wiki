@@ -1,5 +1,7 @@
 
-Link: https://dbdiagram.io/d/diagrama-base-de-dados-69114a1b6735e11170f97a78
+## Recursos
+[dbdiagram - Diagrama da base de dados](https://dbdiagram.io/d/diagrama-base-de-dados-69114a1b6735e11170f97a78)
+
 
 ## Visão Geral 
 O projeto adota a estratégia de **Monorepo**, unificando o código do cliente (frontend) e do servidor (backend) para facilitar o versionamento e a integração.
