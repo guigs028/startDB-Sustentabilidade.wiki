@@ -1,1 +1,0 @@
-Aqui ficaram documentações sobre tomada de decisões afim de orientar o time nas proximas features
