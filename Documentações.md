@@ -13,6 +13,8 @@ Aqui ficaram documentações tecnicas sobre features no Backend afim de orientar
 
 Implementação do endpoint de pontos de coleta (GET /pontos) permitindo filtro dinamicos. O gerador consegue encontrar locais de descarte filtrando pelo nome do local ou pelo tipo de material aceito.
 
+Disclaimer: Atualmente Apenas Gerador e Coletor podem listar, possivelmente possamos expandir e liberar o acesso ao publico em prol de atrair users fora da plataforma.
+
 #### Request e Response
 Exemplos de Requisição
 ````
