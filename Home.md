@@ -117,5 +117,8 @@ Para entender o fluxo da aplicação, mapeamos as etapas principais de cada perf
    - [Recicla +Brasil ](https://github.com/fabianojunior139/Recicla-Brasil)
    - [Recicla365 ](https://www.ecycle.com.br/categoria/agua-e-saneamento/compostagem/)
        - [ecycle](https://www.ecycle.com.br/categoria/agua-e-saneamento/compostagem/) -
-- i
+- Uso de IA
+- Inspiração de arquetipos de projetos
+  - [petclinic](https://github.com/spring-petclinic/spring-petclinic-rest)
+  - [Recicla-Brasil](https://github.com/fabianojunior139/Recicla-Brasil)
 
