@@ -5,6 +5,27 @@ Aqui ficaram documentações tecnicas sobre features no Backend afim de orientar
 
 
 ### Banco de dados
+Guia para configrar o anbiente local, criar o banco de dados `ecopoints` e verificar se as tabelas foram criados corretamente pelo hibernate.
+Pré-requisito: PostgreSQL instalado
+Não esqueça de ver o application properties
+
+1. Criação do Banco de dados
+````
+psql -U postgres -h localhost
+
+// Dentro do banco execute o comando para criar o banco
+CREATE DATABASE ecopoints;
+
+// verifique as tabelas
+/dt
+
+````
+2. Reset do banco (apenas em caso extremo)
+````
+DROP TABLE IF EXISTS descartes, ponto_coleta_materiais, pontos_coleta, materiais, usuarios CASCADE;
+````
+
+
 ### Registro
 ### Login
 
