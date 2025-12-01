@@ -2,12 +2,17 @@ Aqui ficaram documentações tecnicas sobre features no Backend afim de orientar
 
 
 ### Inicialização da aplicação
+#### Pré-requisitos
+* Java JDK 17
+* Maven
+* PostgreSQL
+* VScode
 
-
-### Banco de dados
+#### Configuração do Banco de dados
 Guia para configrar o anbiente local, criar o banco de dados `ecopoints` e verificar se as tabelas foram criados corretamente pelo hibernate.
 Pré-requisito: PostgreSQL instalado
-Não esqueça de ver o application properties
+
+Abra o arquivo: `src/main/resources/application.properties` e verifique se as credenciais correspondem ao seu PostgreSQL
 
 1. Criação do Banco de dados
 ````
@@ -24,7 +29,10 @@ CREATE DATABASE ecopoints;
 ````
 DROP TABLE IF EXISTS descartes, ponto_coleta_materiais, pontos_coleta, materiais, usuarios CASCADE;
 ````
-
+#### Como rodar a aplicação
+````
+./mvnw spring-boot:run
+````
 
 ### Registro
 ### Login
