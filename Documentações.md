@@ -8,5 +8,50 @@ Aqui ficaram documentações tecnicas sobre features no Backend afim de orientar
 ### Registro
 ### Login
 
+### Busca de pontos de coleta
+[Card 30](https://github.com/users/guigs028/projects/2?pane=issue&itemId=141829726&issue=guigs028%7CstartDB-Sustentabilidade%7C30)
+
+Implementação do endpoint de pontos de coleta (GET /pontos) permitindo filtro dinamicos. O gerador consegue encontrar locais de descarte filtrando pelo nome do local ou pelo tipo de material aceito.
+
+Exemplos de Requisição
+````
+GET http://localhost:8080/api/v1/pontos              => Pega todos os pontos
+GET http://localhost:8080/api/v1/pontos?nome=centro  => Pega os ponto pelo nome do local
+GET http://localhost:8080/api/v1/pontos?materialId=1 => Pega os pontos pelo tipo
+
+Mais informações se encontram no swagger da aplicação
+````
+
+Exemplo de resposta (200 OK)
+````
+[
+  {
+    "id": 10,
+    "nome": "Ecoponto Recicla Mais",
+    "endereco": "Rua das Flores, 123",
+    "materiais": [
+      "Vidro",
+      "Plástico"
+    ]
+  }
+]
+````
+#### Decisões tecnicas Importantes:
+Uso de JPA Specification (Substituição do @Query)
+Inicialmente, foi feito a tentativa de utilizar uma consulta estatica com Query. Mas optou-se por refatorar para JPA Specification pelos seguintes motivos
+* Segurança e Tipagem: Evita erros de conversão de tipos do PostgreSQL e previne SQL inkection.
+* Manutenibilidade: A lógica de filtro foi isolada em uma classe, desacoplando o repositorio da logica.
+
+Para manter o projeto organizado seguindo boas praticas foi criada a seguinte estrutura:
+* repository.specs: Contém as classes de especificação (ex: PontoColetaSpecs). Isso evita poluir o pacote de repositórios com classes utilitárias de query.
+
+Foi utilizado query.distinct(true) na Specification para evitar que o LEFT JOIN com a tabela de materiais trouxesse linhas duplicadas do mesmo Ponto de Coleta no resultado final.
+
+Referencias que ajudaram a concluir esse card
+* [link 1](https://www.youtube.com/watch?v=1hV-HNdVkJw)
+* [link 2](https://blog.formacao.dev/introducao-ao-uso-de-specification-no-spring-boot/)
+* [link 2](https://vanderloureiro.medium.com/consulta-parametrizada-com-spring-data-specification-3f9ec82d0f02)
+* [link 4](https://docs.spring.io/spring-data/jpa/reference/jpa/specifications.html)
+
 
 ---
