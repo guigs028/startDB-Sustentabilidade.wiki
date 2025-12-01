@@ -49,10 +49,10 @@ Para manter o projeto organizado seguindo boas praticas foi criada a seguinte es
 Foi utilizado query.distinct(true) na Specification para evitar que o LEFT JOIN com a tabela de materiais trouxesse linhas duplicadas do mesmo Ponto de Coleta no resultado final.
 
 Referencias que ajudaram a concluir esse card
-* [link 1](https://www.youtube.com/watch?v=1hV-HNdVkJw)
-* [link 2](https://blog.formacao.dev/introducao-ao-uso-de-specification-no-spring-boot/)
-* [link 2](https://vanderloureiro.medium.com/consulta-parametrizada-com-spring-data-specification-3f9ec82d0f02)
-* [link 4](https://docs.spring.io/spring-data/jpa/reference/jpa/specifications.html)
+* [Vídeo: Filtragem avançada com Specifications](https://www.youtube.com/watch?v=1hV-HNdVkJw)
+* [Introdução ao Specification no Spring Boot](https://blog.formacao.dev/introducao-ao-uso-de-specification-no-spring-boot/)
+* [Artigo: Consulta parametrizada com Specification](https://vanderloureiro.medium.com/consulta-parametrizada-com-spring-data-specification-3f9ec82d0f02)
+* [Doc Oficial: Spring Data JPA Specifications](https://docs.spring.io/spring-data/jpa/reference/jpa/specifications.html)
 
 
 ---
