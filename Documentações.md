@@ -8,6 +8,9 @@ Aqui ficaram documentações tecnicas sobre features no Backend afim de orientar
 ### Registro
 ### Login
 
+### Solicitação Descarte - Gerador
+### Gestão de Pontos de Coleta - CRUD Coletor
+
 ### Busca de pontos de coleta
 [Card 30](https://github.com/users/guigs028/projects/2?pane=issue&itemId=141829726&issue=guigs028%7CstartDB-Sustentabilidade%7C30)
 
