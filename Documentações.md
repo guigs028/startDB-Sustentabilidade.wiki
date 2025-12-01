@@ -13,6 +13,7 @@ Aqui ficaram documentações tecnicas sobre features no Backend afim de orientar
 
 Implementação do endpoint de pontos de coleta (GET /pontos) permitindo filtro dinamicos. O gerador consegue encontrar locais de descarte filtrando pelo nome do local ou pelo tipo de material aceito.
 
+#### Request e Response
 Exemplos de Requisição
 ````
 GET http://localhost:8080/api/v1/pontos              => Pega todos os pontos
@@ -36,7 +37,7 @@ Exemplo de resposta (200 OK)
   }
 ]
 ````
-#### Decisões tecnicas Importantes:
+#### Decisões tecnicas Importantes
 Uso de JPA Specification (Substituição do @Query)
 Inicialmente, foi feito a tentativa de utilizar uma consulta estatica com Query. Mas optou-se por refatorar para JPA Specification pelos seguintes motivos
 * Segurança e Tipagem: Evita erros de conversão de tipos do PostgreSQL e previne SQL inkection.
