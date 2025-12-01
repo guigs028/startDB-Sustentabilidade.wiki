@@ -35,6 +35,38 @@ DROP TABLE IF EXISTS descartes, ponto_coleta_materiais, pontos_coleta, materiais
 ````
 
 ### 2. Registro
+[Card 22 ](https://github.com/users/guigs028/projects/2/views/1?pane=issue&itemId=141415684&issue=guigs028%7CstartDB-Sustentabilidade%7C22)
+Implementação do fluxo de cadastro para usuarios dos tipos Gerador e coletor. O sistema recebe dados, valida e persiste a senha hasheada no banco de dados.
+
+#### Request e Response
+
+Exemplo de requisição
+````
+POST /api/v1/auth/register
+````
+
+Exemplo de resposta
+````
+{
+  "nome": "fulano",
+  "email": "teste@gmail.com",
+  "senha": "minhasenhasupersecreta",
+  "tipo": "COLETOR"
+}
+````
+Response
+* Sucesso: 201 Created (Corpo vazio, por motivos de segurança).
+* Erro (Email duplicado): 409 Conflict ou 400 Bad Request.
+* Erro (Validação): 400 Bad Request (caso a senha seja curta ou email inválido).
+
+#### Decisões Técnicas Importantes
+Para atender o requissito de não salvar senhas em texto plano, foi utilizado o Bcrypt
+
+Referencias:
+* [Autenticação e Autorização com Spring Security, JWT Tokens e Roles](https://www.youtube.com/watch?v=5w-YCcOjPD0&t=1742s)
+
+#### 
+
 ### 3. Login
 
 ### 4. Solicitação Descarte - Gerador
