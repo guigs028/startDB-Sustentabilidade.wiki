@@ -36,6 +36,7 @@ DROP TABLE IF EXISTS descartes, ponto_coleta_materiais, pontos_coleta, materiais
 
 ### 2. Registro
 [Card 22 ](https://github.com/users/guigs028/projects/2/views/1?pane=issue&itemId=141415684&issue=guigs028%7CstartDB-Sustentabilidade%7C22)
+
 Implementação do fluxo de cadastro para usuarios dos tipos Gerador e coletor. O sistema recebe dados, valida e persiste a senha hasheada no banco de dados.
 
 #### Request e Response
