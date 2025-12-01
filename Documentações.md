@@ -1,7 +1,7 @@
 Aqui ficaram documentações tecnicas sobre features no Backend afim de orientar e auxiliar o time no Desenvolvimento.
 
 
-### Inicialização da aplicação
+### 1. Inicialização da aplicação
 #### Pré-requisitos
 * Java JDK 17
 * Maven
@@ -34,13 +34,13 @@ DROP TABLE IF EXISTS descartes, ponto_coleta_materiais, pontos_coleta, materiais
 ./mvnw spring-boot:run
 ````
 
-### Registro
-### Login
+### 2. Registro
+### 3. Login
 
-### Solicitação Descarte - Gerador
-### Gestão de Pontos de Coleta - CRUD Coletor
+### 4. Solicitação Descarte - Gerador
+### 5. Gestão de Pontos de Coleta - CRUD Coletor
 
-### Busca de pontos de coleta
+### 6. Busca de pontos de coleta
 [Card 30](https://github.com/users/guigs028/projects/2?pane=issue&itemId=141829726&issue=guigs028%7CstartDB-Sustentabilidade%7C30)
 
 Implementação do endpoint de pontos de coleta (GET /pontos) permitindo filtro dinamicos. O gerador consegue encontrar locais de descarte filtrando pelo nome do local ou pelo tipo de material aceito.
