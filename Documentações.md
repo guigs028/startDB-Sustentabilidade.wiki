@@ -1,5 +1,6 @@
 Aqui ficaram documentações tecnicas sobre features no Backend afim de orientar e auxiliar o time no Desenvolvimento.
 
+Para mais informações consulte o [Swagger](http://localhost:8080/swagger-ui/index.html) do projeto.
 
 ### 1. Inicialização da aplicação
 #### Pré-requisitos
@@ -110,7 +111,36 @@ Referencias: (foi a mesma do registro)
 
 
 ### 4. Solicitação Descarte - Gerador
+Permite que o usuario com perfil gerador solicite a entrega de residuo ao coleto.
+
+#### Request e Response 
+
+Endpoint: POST /api/v1/descartes Permissão: ROLE_GERADOR
+````
+{
+  "pontoColetaId": 10,
+  "materialId": 5,
+  "quantidade": 2.5,
+  "unidadeMedida": "KG",
+  "descricao": "Garrafas de vidro limpas e sem tampa"
+}
+````
+
+Response
+````
+{
+  "id": 55,
+  "nomePonto": "Ecoponto Central",
+  "nomeMaterial": "Vidro",
+  "quantidade": 2.5,
+  "unidade": "KG",
+  "status": "PENDENTE",
+  "dataCriacao": "2025-12-03T14:30:00"
+}
+````
+
 ### 5. Gestão de Pontos de Coleta - CRUD Coletor
+
 
 ### 6. Busca de pontos de coleta
 [Card 30](https://github.com/users/guigs028/projects/2?pane=issue&itemId=141829726&issue=guigs028%7CstartDB-Sustentabilidade%7C30)
@@ -197,7 +227,5 @@ Arquivo: `src/main/java/com/ecodb/eco_points/config/SecurityConfig.java`
 
 #### Referencias que ajudaram
 * [Spring CORS Support](https://docs.spring.io/spring-security/reference/servlet/integrations/cors.html)
-
-### p
 
 ---
