@@ -140,7 +140,41 @@ Response
 ````
 
 ### 5. Gestão de Pontos de Coleta - CRUD Coletor
+[Card 27](https://github.com/users/guigs028/projects/2/views/1?pane=issue&itemId=141820521&issue=guigs028%7CstartDB-Sustentabilidade%7C27)
+Permite que usuários com perfil Coletor cadastrem, visualizem, editem e removam seus locais de coleta. É através desta funcionalidade que o coletor disponibiliza seus serviços para os geradores.
 
+1. Criar Ponto
+Rota: POST /api/v1/pontos
+Descrição: Cadastra um novo ponto vinculado automaticamente ao usuário logado.
+
+Corpo (JSON):
+````
+{
+  "nome": "Ecoponto Central",
+  "endereco": "Rua das Flores, 123",
+  "contato": "(11) 99999-9999",
+  "materiaisAceitos": [1, 2, 5] // IDs dos materiais
+}
+````
+
+2. Listar Meus Pontos
+Rota: GET /api/v1/pontos/meus
+
+Descrição: Retorna apenas os pontos pertencentes ao coletor logado.
+
+3. Editar Ponto
+Rota: PUT /api/v1/pontos/{id}
+
+Descrição: Atualiza os dados cadastrais e a lista de materiais aceitos.
+
+Regra: Sobrescreve a lista antiga de materiais pela nova enviada.
+
+4. Excluir Ponto
+Rota: DELETE /api/v1/pontos/{id}
+
+Descrição: Remove o ponto de coleta do sistema.
+
+Retorno: 204 No Content.
 
 ### 6. Busca de pontos de coleta
 [Card 30](https://github.com/users/guigs028/projects/2?pane=issue&itemId=141829726&issue=guigs028%7CstartDB-Sustentabilidade%7C30)
