@@ -101,11 +101,11 @@ ele retorna o token assinado
 * 401 Unauthorized: Retornado caso o e-mail não exista ou a senha não coincida com o hash salvo.
 * 400 Bad Request: Caso os campos enviados sejam inválidos (validação @Valid).
 
-#### Regras de negocio
+Regras de negocio
 * Validacao segura: Verifica existencia do email e compara a senha com o hash.
 * Emissão do token: Gera um JWT contendo email e role. A validade é de 24h.
 
-#### Referencias: (foi a mesma do registro)
+Referencias: (foi a mesma do registro)
 * [Autenticação e Autorização com Spring Security, JWT Tokens e Roles](https://www.youtube.com/watch?v=5w-YCcOjPD0&t=1742s)
 
 
