@@ -123,6 +123,20 @@ Referencias que ajudaram a concluir esse card
 
 
 ### Integração CORS
+[Card 40](https://github.com/users/guigs028/projects/2/views/1?pane=issue&itemId=142446934&issue=guigs028%7CstartDB-Sustentabilidade%7C40)
+
+Para impedir que os navegadores bloqueiem requisições feitas pelo frontend adicionamos a integração CORS diretamente no spring
+
+* **Origens:** `http://localhost:5173` (Vite) e `http://localhost:3000` (React Padrão).
+* **Métodos:** `GET`, `POST`, `PUT`, `DELETE`, `PATCH`.
+* **Credenciais:** Habilitado (`AllowCredentials = true`) para suportar envio de cookies ou tokens se necessário.
+
+### Implementação
+Arquivo: `src/main/java/com/ecodb/eco_points/config/SecurityConfig.java`
+
+### Referencias que ajudaram
+* [cors](https://docs.spring.io/spring-security/reference/servlet/integrations/cors.html)
+
 
 ### S
 
