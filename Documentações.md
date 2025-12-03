@@ -69,6 +69,45 @@ Referencias:
 #### 
 
 ### 3. Login
+[Card 23](https://github.com/users/guigs028/projects/2/views/1?pane=issue&itemId=141419258&issue=guigs028%7CstartDB-Sustentabilidade%7C23)
+
+Para permitir que usuarios tanto (Gerador e Coletor) entrem em nossa aplicação precisamos garantir a segurança deles. Foi realizada a implementação do token JWT permitindo realizar a identificação do tipo de usuario no sistema.
+
+#### Especificações da API
+````
+POST /api/v1/auth/login
+Acesso: Público 
+
+````
+
+#### Request e Response
+Request:
+````
+ {
+  "email": "usuario@exemplo.com",
+  "senha": "senha123"
+ }
+````
+
+Response:
+ele retorna o token assinado
+````
+{
+  "token": "eyJhbGciOiJIUzI1NiJ9.eyJzdWIiOi..."
+}
+````
+
+#### Respostas de Erro
+* 401 Unauthorized: Retornado caso o e-mail não exista ou a senha não coincida com o hash salvo.
+* 400 Bad Request: Caso os campos enviados sejam inválidos (validação @Valid).
+
+#### Regras de negocio
+* Validacao segura: Verifica existencia do email e compara a senha com o hash.
+* Emissão do token: Gera um JWT contendo email e role. A validade é de 24h.
+
+#### Referencias: (foi a mesma do registro)
+* [Autenticação e Autorização com Spring Security, JWT Tokens e Roles](https://www.youtube.com/watch?v=5w-YCcOjPD0&t=1742s)
+
 
 ### 4. Solicitação Descarte - Gerador
 ### 5. Gestão de Pontos de Coleta - CRUD Coletor
@@ -122,7 +161,29 @@ Referencias que ajudaram a concluir esse card
 * [Doc Oficial: Spring Data JPA Specifications](https://docs.spring.io/spring-data/jpa/reference/jpa/specifications.html)
 
 
-### Integração CORS
+### 7. Processamento do descarte
+[Card 36](https://github.com/users/guigs028/projects/2/views/1?pane=issue&itemId=142363227&issue=guigs028%7CstartDB-Sustentabilidade%7C36)
+
+Funcionalidade permite que o coletor visualize as solicitações de descarte que chegaram aos seus pontos e tome uma ação sobre elas (Aceitar/recusar)
+
+1. Listar pendencias: 
+Retornar todos os descartes que estão aguardando aprovação nos pontos de coleta.
+
+````
+Permissão: ROLE_COLETOR
+GET /api/v1/descartes/pendentes
+````
+
+2. Atualizar Status:
+````
+POST /api/v1/descartes/{id}/status
+{
+  "status": "CONCLUIDO"  // ou "CANCELADO"
+}
+````
+
+
+### 8. Integração CORS
 [Card 40](https://github.com/users/guigs028/projects/2/views/1?pane=issue&itemId=142446934&issue=guigs028%7CstartDB-Sustentabilidade%7C40)
 
 Para impedir que os navegadores bloqueiem requisições feitas pelo frontend adicionamos a integração CORS diretamente no spring
@@ -135,8 +196,7 @@ Para impedir que os navegadores bloqueiem requisições feitas pelo frontend adi
 Arquivo: `src/main/java/com/ecodb/eco_points/config/SecurityConfig.java`
 
 #### Referencias que ajudaram
-* [cors](https://docs.spring.io/spring-security/reference/servlet/integrations/cors.html)
-
+* [Spring CORS Support](https://docs.spring.io/spring-security/reference/servlet/integrations/cors.html)
 
 ### p
 
