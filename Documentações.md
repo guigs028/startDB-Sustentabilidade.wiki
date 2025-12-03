@@ -122,4 +122,8 @@ Referencias que ajudaram a concluir esse card
 * [Doc Oficial: Spring Data JPA Specifications](https://docs.spring.io/spring-data/jpa/reference/jpa/specifications.html)
 
 
+### Integração CORS
+
+### S
+
 ---
