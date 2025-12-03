@@ -131,13 +131,13 @@ Para impedir que os navegadores bloqueiem requisições feitas pelo frontend adi
 * **Métodos:** `GET`, `POST`, `PUT`, `DELETE`, `PATCH`.
 * **Credenciais:** Habilitado (`AllowCredentials = true`) para suportar envio de cookies ou tokens se necessário.
 
-### Implementação
+#### Implementação
 Arquivo: `src/main/java/com/ecodb/eco_points/config/SecurityConfig.java`
 
-### Referencias que ajudaram
+#### Referencias que ajudaram
 * [cors](https://docs.spring.io/spring-security/reference/servlet/integrations/cors.html)
 
 
-### S
+### p
 
 ---
