@@ -1,1 +1,0 @@
-Modelo de Scrum adaptado a nosso Time
