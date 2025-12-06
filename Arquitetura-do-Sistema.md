@@ -20,5 +20,7 @@ Componentes no Sistema:
 ### Diagrama de Classes
 Esboço das classes que contém no Backend.
 
+<img src="https://github.com/user-attachments/assets/083c24b6-f18e-4926-bc79-0e3099d29ea8" width="1034" height="625">
+
 
 
