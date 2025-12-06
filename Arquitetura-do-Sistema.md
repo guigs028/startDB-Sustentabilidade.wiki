@@ -2,7 +2,7 @@
 ## Recursos
 [dbdiagram - Diagrama da base de dados](https://dbdiagram.io/d/diagrama-base-de-dados-69114a1b6735e11170f97a78)
 
-[Mermaid Chat#](https://www.mermaidchart.com/app/projects/d44e90b9-9c73-4c0b-b678-9ee8caf3a32a/diagrams/d3fa3de5-df8d-471d-b919-6299a59bc9f8/share/invite/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkb2N1bWVudElEIjoiZDNmYTNkZTUtZGY4ZC00NzFkLWI5MTktNjI5OWE1OWJjOWY4IiwiYWNjZXNzIjoiVmlldyIsImlhdCI6MTc2NTA1NTY3MX0.MEdCLJJ4motwteIWVjBA-p_y026eEXz7anwNa6cE6UA)
+[Mermaid Chart](https://www.mermaidchart.com/app/projects/d44e90b9-9c73-4c0b-b678-9ee8caf3a32a/diagrams/d3fa3de5-df8d-471d-b919-6299a59bc9f8/share/invite/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJkb2N1bWVudElEIjoiZDNmYTNkZTUtZGY4ZC00NzFkLWI5MTktNjI5OWE1OWJjOWY4IiwiYWNjZXNzIjoiVmlldyIsImlhdCI6MTc2NTA1NTY3MX0.MEdCLJJ4motwteIWVjBA-p_y026eEXz7anwNa6cE6UA)
 
 ## Visão Geral 
 O projeto adota a estratégia de **Monorepo**, unificando o código do cliente (frontend) e do servidor (backend) para facilitar o versionamento e a integração.
