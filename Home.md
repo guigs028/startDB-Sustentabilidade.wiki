@@ -2,21 +2,10 @@
 
 Bem-vindo à wiki do projeto **Sistema de Gestão de Resíduos**, é uma aplicação web colaborativa que conecta **geradores de resíduos** a **coletores**, incentivando práticas ambientais responsáveis como reciclagem, doação, compostagem e descarte correto.
 
-
-## Documentações
-* 1
-
+## Tema
+O sistema aborda o tema da sustentabilidade através de uma abordagem comunitária e se insere no contexto de **Logistica Reversa**, utilizando a tecnologia para facilitar a conexão entre a geração de resíduos domésticos e sua destinação correta.
 
 Esta wiki documenta o planejamento, decisões técnicas e guias necessários para entender e contribuir com o desenvolvimento do sistema.
-
----
-##  Estrutura Geral da Wiki
-
-A wiki seguirá a seguinte organização:
-
-- **Home** - visão geral + navegação principal  
-- **Sprints** - planejamento detalhado do desenvolvimento  
-- **Fluxo de Versionamento** - orientações sobre versionamento 
 
 ---
 
@@ -26,24 +15,23 @@ A wiki seguirá a seguinte organização:
 Famílias e pequenas empresas geram diariamente resíduos que poderiam ser reciclados ou reutilizados, mas acabam no lixo comum devido à falta de informação sobre como separar corretamente e à dificuldade logística de encontrar locais que aceitem materiais específicos (como eletrônicos, óleo, vidro ou roupas).
 
 
-### O objetivo
+### O Objetivo
 
 - Registrar resíduos gerados para encontrar o melhor destino  
-- Ajudar usuários a entender a separação correta do lixo  
-- Exibir pontos de coleta no mapa (doação, reciclagem, compostagem etc.)  
+- Exibir pontos de coleta para os geradores no mapa (doação, reciclagem, compostagem etc.) 
 - Permitir que coletores se cadastrem informando endereços e horários  
 
 ## Atores no sistema:
 
-### 👤 Gerador
+### Gerador
 Usuários comuns que desejam descartar itens corretamente.
-- Dores: Não sabe onde fica o ecoponto; não sabe se a caixa de pizza é reciclável.
-- Objetivo: Encontrar o ponto de descarte mais próximo de forma rápida.
+- Dores: Quer ajudar o meio ambiente mas não sabe onde fica o ecoponto correto do descarte em mão. Como ele vai ajudar o Planeta?
+- Objetivo: Encontrar o ponto de descarte mais próximo de forma.
 
-### ♻️ Coletor
-Usuários que disponibilizam pontos de coleta e doação, alimentando o mapa colaborativamente (crowdsourcing).
-- Dores: Baixa visibilidade do seu ponto de coleta; recebimento de materiais misturados/errados.
-- Objetivo: Divulgar seu local e especificar quais materiais aceita receber.
+### Coletor
+Usuários que disponibilizam pontos de coleta e doação, alimentando o sistema colaborativamente (crowdsourcing).
+- Dores: Baixa visibilidade do seu ponto de coleta; recebimento de materiais misturados/errados. Dificultando o reaproveitamento ou descarte correto.
+- Objetivo: Divulgar seu local e especificar quais materiais aceita receber a fim de ter em mãos o descarte.
 
 ## MVP
 1. Autenticação: Login e Cadastro para Geradores e Coletores.
