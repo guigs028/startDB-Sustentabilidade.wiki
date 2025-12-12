@@ -20,7 +20,8 @@ Tentamos se inspirar nas estrutura abaixo sem afetar o nosso projeto e nem preju
 * [Recicla +Brasil](https://github.com/fabianojunior139/Recicla-Brasil) - Referencia em questão de organização de pasta (Monorepo)
 * [ecycle](https://www.ecycle.com.br/categoria/agua-e-saneamento/compostagem/) - Esta foi a maior referencia para o nosso projeto em questão de ideia.
 
-### A respeito das imagens, icones e codigos prontos utilizados
+### A respeito das imagens, icones, codigos prontos e APIs utilizadas
 * As imagens foram retiradas do site [unsplash](https://unsplash.com/pt-br)
 * Os icones usados no design foram retirados de [lucide](https://lucide.dev/icons/arrow-big-left-dash?search=leave)
 * Codigos prontos que foram utilizados em algumas situações [flowbite](https://flowbite-react.com/)
+* Para a realização do mapa foi integrado a API OpenStreetMap
