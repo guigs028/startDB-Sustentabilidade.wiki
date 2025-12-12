@@ -21,6 +21,9 @@ Famílias e pequenas empresas geram diariamente resíduos que poderiam ser recic
 - Exibir pontos de coleta para os geradores no mapa (doação, reciclagem, compostagem etc.) 
 - Permitir que coletores se cadastrem informando endereços e horários  
 
+> ⚠️ **Nota de Escopo (Geolocalização):**
+> Para fins de validação deste MVP (Produto Mínimo Viável), a base de dados e a visualização inicial do mapa estão delimitadas à região de **Porto Alegre (RS)**. Embora a arquitetura do sistema esteja pronta para varios lugares, os dados de teste focam nesta localidade.
+
 ## Atores no sistema:
 
 ### Gerador
