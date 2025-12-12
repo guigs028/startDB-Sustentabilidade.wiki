@@ -1,6 +1,6 @@
-Aqui ficaram documentações tecnicas sobre features no Backend afim de orientar e auxiliar o time no Desenvolvimento.
+Aqui ficaram documentações tecnicas sobre features no Backend afim de orientar e auxiliar o time no Desenvolvimento e deixar claro o uso de referencias no desenvolvimento.
 
-Para mais informações consulte o [Swagger](http://localhost:8080/swagger-ui/index.html) do projeto.
+Para informações completas sobre cada rota consulte o [Swagger](http://localhost:8080/swagger-ui/index.html) do projeto. (Necessario estar com o projeto rodando)
 
 ### 1. Inicialização da aplicação
 #### Pré-requisitos
