@@ -3,17 +3,17 @@ Essa pagina documenta nosso processo e convenções adotadas pela equipe para ga
 
 ---
 ### Gestão e Organização
-Adotamos uma abordagem hibrida baseada em metodologias ageis para gerenciar as tarefas e entregas.
+Adotamos uma abordagem híbrida baseada em metodologias ágeis para gerenciar as tarefas e entregas, permitindo flexibilidade e adaptação rápida a mudanças.
 
-Cada um assumiu a função que era necessitada no momento de acordo com o card, seja no Backend ou no Frontend. 
+Atuamos de forma colaborativa e multidisciplinar. Não houve divisão rígida de papéis; cada integrante assumiu funções de Backend ou Frontend conforme a necessidade do card e do momento do projeto, garantindo que não houvesse gargalos.
 
 ---
 ### Kanban
 Utilizamos o quadro do github Projects para visualizar o fluxo do nosso trabalho.
 * Backlog
-* Todo
-* Fazendo
-* Concluido
+* To do
+* In Progress
+* Done
 
 Cada um movimentou e escolheu os cards de acordo com a preferencia. 
 
