@@ -15,13 +15,13 @@ Essas telas servirão como base para o desenvolvimento da nossa aplicação (tal
 <img width="915" height="601" alt="image" src="https://github.com/user-attachments/assets/822e7cee-92b9-45ac-98f1-76c1dddf1310" />
 
 
-## 🗺️ Sitemap & Fluxo de Navegação
+## Sitemap & Fluxo de Navegação
 
 A aplicação possui uma estrutura condicional baseada no tipo de perfil: **Visitante**, **Gerador** (Cidadão) ou **Coletor** (Ponto de Coleta).
 
 ### 1. Acesso Público (Visitante)
 * **Landing Page (Tela 1)**
-    * **Objetivo:** Apresentar a solução e educar sobre o descarte correto.
+    * **Objetivo:** Apresentar a solução.
     * **Componentes:** Navbar (Login/Cadastro), Seção Hero (Sobre o Sistema), Rodapé Institucional.
     * **Login/Registro:** Modal ou Card incorporado na Home que direciona o usuário para o dashboard correto.
 
@@ -46,7 +46,7 @@ A aplicação possui uma estrutura condicional baseada no tipo de perfil: **Visi
 
 ---
 
-## 🎨 Diretrizes Visuais (Style Guide)
+## Diretrizes Visuais (Style Guide)
 
 ### Paleta de Cores
 *Definições baseadas no tema de sustentabilidade.*
