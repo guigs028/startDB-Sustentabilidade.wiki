@@ -1,6 +1,11 @@
 # Home - Sistema de Gestão de Resíduos
 
-Bem-vindo à wiki do projeto **Sistema de Gestão de Resíduos**, uma plataforma colaborativa que conecta **geradores de resíduos** a **coletores**, incentivando práticas ambientais responsáveis como reciclagem, doação, compostagem e descarte correto.
+Bem-vindo à wiki do projeto **Sistema de Gestão de Resíduos**, é uma aplicação web colaborativa que conecta **geradores de resíduos** a **coletores**, incentivando práticas ambientais responsáveis como reciclagem, doação, compostagem e descarte correto.
+
+
+## Documentações
+* 1
+
 
 Esta wiki documenta o planejamento, decisões técnicas e guias necessários para entender e contribuir com o desenvolvimento do sistema.
 
