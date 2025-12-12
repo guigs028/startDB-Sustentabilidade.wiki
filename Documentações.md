@@ -2,6 +2,60 @@ Aqui ficaram documentações tecnicas sobre features no Backend afim de orientar
 
 Para informações completas sobre cada rota consulte o [Swagger](http://localhost:8080/swagger-ui/index.html) do projeto. (Necessario estar com o projeto rodando)
 
+---
+# Endpoints da API
+
+Abaixo estão listadas todas as rotas disponíveis na API `eco_points`.
+
+**Base URL:** `/api/v1`
+
+## Autenticação (`/auth`)
+Rotas públicas para acesso ao sistema.
+
+| Método | Rota | Descrição | Permissão |
+| :--- | :--- | :--- | :--- |
+| `POST` | `/auth/login` | Realiza login e retorna Token JWT. | Pública |
+| `POST` | `/auth/register` | Cria um novo usuário (Gerador ou Coletor). | Pública |
+
+## Descartes (`/descartes`)
+Gerenciamento de solicitações de descarte de resíduos.
+
+| Método | Rota | Descrição | Permissão |
+| :--- | :--- | :--- | :--- |
+| `POST` | `/descartes` | Cria solicitação de descarte. | `GERADOR` |
+| `GET` | `/descartes/historico` | Histórico de descartes do usuário. | `GERADOR` |
+| `DELETE` | `/descartes/{id}` | Cancela uma solicitação. | `GERADOR` |
+| `GET` | `/descartes/pendentes` | Lista descartes aguardando coleta. | `COLETOR` |
+| `POST` | `/descartes/{id}/status` | Atualiza status (ex: para recolhido). | `COLETOR` |
+
+## Pontos de Coleta (`/pontos`)
+Locais físicos para entrega de resíduos.
+
+| Método | Rota | Descrição | Permissão |
+| :--- | :--- | :--- | :--- |
+| `GET` | `/pontos` | Busca pontos (filtros: `nome`, `materialId`). | Autenticado |
+| `POST` | `/pontos` | Cria um novo ponto de coleta. | `COLETOR` |
+| `GET` | `/pontos/meus` | Lista pontos criados pelo coletor logado. | `COLETOR` |
+| `PUT` | `/pontos/{id}` | Edita um ponto de coleta. | `COLETOR` |
+| `DELETE` | `/pontos/{id}` | Remove um ponto de coleta. | `COLETOR` |
+
+## Materiais (`/materiais`)
+Tipos de resíduos aceitos.
+
+| Método | Rota | Descrição | Permissão |
+| :--- | :--- | :--- | :--- |
+| `GET` | `/materiais` | Lista materiais recicláveis disponíveis. | Autenticado |
+
+## Usuário (`/usuarios`)
+Gestão de perfil.
+
+| Método | Rota | Descrição | Permissão |
+| :--- | :--- | :--- | :--- |
+| `GET` | `/usuarios/me` | Dados do usuário logado. | Autenticado |
+| `PUT` | `/usuarios/me` | Atualiza dados do perfil. | Autenticado |
+
+---
+# Guia de Desenvolvimento e Features
 ### 1. Inicialização da aplicação
 #### Pré-requisitos
 * Java JDK 17
