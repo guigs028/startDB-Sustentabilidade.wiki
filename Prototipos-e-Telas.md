@@ -1,18 +1,22 @@
+Este capítulo visa apresentar as telas de design de nossa aplicação a fim de demonstrar a **evolução**, **interface** e **fluxo de navegação**.
 
-## Recursos Visuais
-* Link pro Figma: https://www.figma.com/design/papolSWLpcvXhH1Q3PiE82/startDB-Sustentabilidade?m=auto&t=Le449GC4puv5leS0-1
+> Utilizamos o [Lovable](https://lovable.dev/) alimentado por um design de exemplo e o esboço de nossa ideia para gerar um Design mais proximo do que almejavamos, e nos guiar na construção das telas após isso transferimos para o Figma e mapeamos as cores.
 
+Link do Figma: https://www.figma.com/design/papolSWLpcvXhH1Q3PiE82/startDB-Sustentabilidade?m=auto&t=Le449GC4puv5leS0-1
 
 ## Wireframe
-Esboço simples da aplicação envolvendo os fluxos do sistema.
+Esboço simples inicial da aplicação envolvendo os fluxos do sistema.
 
 <img width="719" height="735" alt="image" src="https://github.com/user-attachments/assets/63bc3be3-581c-4ca7-809a-fdb3fc5c9788" />
 
+> Disclaimer: Este esboço foi o ponta pé inicial para a estruturação das telas no figma e da construção do Frontend 
 
 ## Telas do Figma da nossa aplicação 
-Essas telas servirão como base para o desenvolvimento da nossa aplicação (talvez mude durante o desenvolvimento)
+Essas telas servirão como base para o desenvolvimento da nossa aplicação 
 
 <img width="915" height="601" alt="image" src="https://github.com/user-attachments/assets/822e7cee-92b9-45ac-98f1-76c1dddf1310" />
+
+> Disclaimer: Elas sofrerão algumas alterações durante o desenvolvimento e podem estar levemente diferentes da aplicação final.
 
 
 ## Sitemap & Fluxo de Navegação
