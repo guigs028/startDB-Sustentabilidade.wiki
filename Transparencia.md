@@ -8,7 +8,7 @@ Utilizamos de maneira pontual como uma ferramenta de apoio na hora do desenvolvi
 Utilizamos elas para as seguintes funções:
 - Concepção inicial do Design de telas - Sendo alimentada pela nossa ideia e nosso Wireframe (esboço) ao qual foi pensado em conjunto por todos os integrantes do grupo.
 - Correção de bugs - Durante o desenvolvimento do backend e frontend encontramos bugs, para resolução e entendimento dos problemas.
-- Atuou como um guia durante o desenvolvimento sugerindo melhorias no Backend e no Frontend.
+- Atuou como um apoio durante o aprendizado no projeto.
 
 Importante ressaltar que toda e qualquer sugestão foi devidamente analisada por cada um dos integrantes, bem como validada antes de ser inserida.
 
