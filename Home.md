@@ -41,7 +41,9 @@ Usuários que disponibilizam pontos de coleta e doação, alimentando o sistema 
 5. Registro de descartes pelo Gerador
 6. Avaliação de descarte pelo coletor (Concluir ou Negar)
 
-## Requisitos funcionais (RF)
+## Requisitos
+
+### Requisitos funcionais (RF)
 * [RF-00] - Autenticação e Perfil
   - RF-001: O sistema deve permitir o cadastro de novos usuários, selecionando o tipo de perfil (Gerador ou Coletor).
   - RF-002: O sistema deve permitir o login de usuários cadastrados.
@@ -59,7 +61,7 @@ Usuários que disponibilizam pontos de coleta e doação, alimentando o sistema 
   - RF-023: O Coletor deve visualizar uma lista com todos os seus pontos cadastrados (Dashboard).
   - RF-024: O Coletor deve visualizar uma lista de descartes e ter a possibilidade de Concluir ou Negar o descarte.
 
-## Requisitos não funcionais (RNF)
+### Requisitos não funcionais (RNF)
 - [RNF-001] - Disponibilidade: O sistema deve estar disponivel via navegadores como chrome e firefox.
 - [RNF-002] - Segurança: As senhas dos usuários devem ser armazenadas de forma criptografada no banco de dados.
 - [RNF-003] - Usabilidade: A interface deve ser intuitiva e limpa, permitindo que um usuário encontre um ponto de coleta em no máximo 3 cliques a partir da tela inicial.
