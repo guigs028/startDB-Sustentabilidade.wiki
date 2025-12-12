@@ -117,13 +117,4 @@ Para entender o fluxo da aplicação, mapeamos as etapas principais de cada perf
 - aceitar descarte (coletor)
 - negar descarte (coletor)
 
-## Transparencia 
-* Utilizamos os seguintes materiais como referencia e auxilio durante o desenvolvimento dessa aplicação:
-   - [Recicla +Brasil ](https://github.com/fabianojunior139/Recicla-Brasil)
-   - [Recicla365 ](https://www.ecycle.com.br/categoria/agua-e-saneamento/compostagem/)
-       - [ecycle](https://www.ecycle.com.br/categoria/agua-e-saneamento/compostagem/) -
-- Uso de IA
-- Inspiração de arquetipos de projetos
-  - [petclinic](https://github.com/spring-petclinic/spring-petclinic-rest)
-  - [Recicla-Brasil](https://github.com/fabianojunior139/Recicla-Brasil)
 
